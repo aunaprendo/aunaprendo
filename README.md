@@ -1,7 +1,7 @@
 # Hi, I'm Georgia
 
 ## About Me
-Methodical problem solver and knowledge seeker transitioning into cybersecurity. I am working towards becoming a Security Analyst and ultimately an Ethical Hacker. My approach emphasizes risk identification, structured analysis, and building resilient, well-documented solutions. I'm an analytical, self-driven learner with experience assessing complex environments, identifying risks, and developing thoughtful solutions. My background in architecture and Peace Corps service strengthened my ability to:
+Analytical, self-driven professional transitioning into a career in cybersecurity, bringing nine years of experience in complex systems coordination, risk assessment, technical documentation, and regulatory compliance. Experienced in root cause analysis, access management, technical troubleshooting, and cross-functional collaboration. Developing hands-on SOC skills through a home lab incident investigation, TryHackMe, programming, and continuous learning. Combines analytical problem-solving with professional accountability, adaptability, and strong attention to detail. My background in architecture and Peace Corps service strengthened my ability to:
 
 - Identify risks and vulnerabilities  
 - Analyze complex systems  
@@ -17,13 +17,13 @@ These skills now support my transition into cybersecurity.
 
 ## Technical Skills
 
-- HTML  
-- CSS  
-- JavaScript  
-- Python  
-- SQL  
-- Git / GitHub  
-- Bootstrap  
+•	Operating Systems: Windows, macOS, Linux (Ubuntu Server, Kali); Virtualization (UTM)
+•	Security Operations: Alert Triage, Incident Response, Log Analysis, Threat Hunting, MITRE ATT&CK
+•	Security Tools: Wazuh (SIEM), auditd, journald, Wireshark/tshark, Nmap, Hydra, John the Ripper
+•	Networking: TCP/IP, DNS, DHCP, VPN, SSH, Packet Analysis
+•	Security Fundamentals: AAA, MFA, Encryption, Access Controls, Active Directory, Malware Basics
+•	Programming and Scripting: Python, Bash, PowerShell, SQL, JavaScript, Git
+•	Operations: Root Cause Analysis, Troubleshooting, Risk Assessment, Technical Documentation
 
 ---
 
